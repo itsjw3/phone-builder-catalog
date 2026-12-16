@@ -1,0 +1,778 @@
+{
+  "apps": [
+    {
+      "id": "app.brave",
+      "name": "Brave",
+      "category": "browser",
+      "package": "com.brave.browser",
+      "source": {
+        "type": "github_release",
+        "repo": "brave/brave-browser",
+        "asset": "^BraveMonoarm64\\.apk$",
+        "releaseName": "^Release "
+      },
+      "versionCode": 0,
+      "versionName": "1.101.66",
+      "signers": [
+        "9c2db70513515fdbfbbc585b3edf3d7123d4dc67c94ffd306361c1d79bbf18ac"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "Official GitHub arm64 build. Shields stay on; it does not use a Google account.",
+      "redistribute": true,
+      "license": "MPL-2.0"
+    },
+    {
+      "id": "app.signal",
+      "name": "Signal",
+      "category": "messaging",
+      "package": "org.thoughtcrime.securesms",
+      "source": {
+        "type": "vendor_url",
+        "kind": "signal",
+        "url": "https://updates.signal.org/android/latest.json",
+        "fileSha256": "6aba97e2bb592acc281024d48511c96dae66f528461181fe164999e3c0ae2c78"
+      },
+      "versionCode": 179102,
+      "versionName": "8.38.5",
+      "signers": [
+        "29f34e5f27f211b424bc5bf9d67162c0eafba2da35af35c16416fc446276ba26"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "RECORD_AUDIO",
+        "CAMERA",
+        "POST_NOTIFICATIONS",
+        "READ_CONTACTS",
+        "WRITE_CONTACTS"
+      ],
+      "privacy_note": "Downloaded from updates.signal.org. Registration is separate and no Google account is used.",
+      "redistribute": true,
+      "license": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "app.bitwarden",
+      "name": "Bitwarden",
+      "category": "passwords",
+      "package": "com.x8bit.bitwarden",
+      "source": {
+        "type": "github_release",
+        "repo": "bitwarden/android",
+        "asset": "^com\\.x8bit\\.bitwarden-fdroid\\.apk$",
+        "tag": "-bwpm$"
+      },
+      "versionCode": 22118,
+      "versionName": "2026.12.0",
+      "signers": [
+        "de6ec91431557995297bf3e65bc80349bc603a04708160618c86bc9994171c90"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "The F-Droid build from the Bitwarden GitHub release, not the Play build.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.nextcloud",
+      "name": "Nextcloud",
+      "category": "files",
+      "package": "com.nextcloud.client",
+      "source": {
+        "type": "github_release",
+        "repo": "nextcloud/android",
+        "asset": "^nextcloud-files-generic-[0-9]+\\.apk$",
+        "tag": ".*"
+      },
+      "versionCode": 350010190,
+      "versionName": "35.1.1",
+      "signers": [
+        "fb009522f65e25802261b67b10a45fd70e610031976f40b28a649e152ded0373"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "Generic GitHub build. The F-Droid signer is different and is not accepted.",
+      "redistribute": true,
+      "license": "GPL-2.0-only"
+    },
+    {
+      "id": "app.fdroid",
+      "name": "F-Droid",
+      "category": "app stores",
+      "package": "org.fdroid.fdroid",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 2000053,
+      "versionName": "2.0.3",
+      "signers": [
+        "43238d512c1e5eb2d6569f4a3afbf5523418b82e0a3ed1552770abb9a9c9ccab"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "The F-Droid client, signed by the F-Droid key.",
+      "redistribute": true,
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "id": "app.aurora",
+      "name": "Aurora Store",
+      "category": "app stores",
+      "package": "com.aurora.store",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 76,
+      "versionName": "4.8.4",
+      "signers": [
+        "5c83c7672b929955dc0a1db89a5e6ae4389e2eae7ec939956041694e5815f532"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "Anonymous Play client. It is not signed in to a Google account by this builder.",
+      "redistribute": true,
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "id": "app.cloudflare",
+      "name": "Cloudflare One",
+      "category": "VPN/DNS",
+      "package": "com.cloudflare.cloudflareoneagent",
+      "source": {
+        "type": "play_anonymous"
+      },
+      "versionCode": 0,
+      "versionName": "",
+      "signers": [
+        "273a3a5e09dc720d3b3945162e724d9a69b21fc542bed7457f115966b145e8bc"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "Play-only. It is never re-hosted. The team login stays on the do-by-hand list.",
+      "redistribute": false,
+      "license": "proprietary"
+    },
+    {
+      "id": "app.cloaked",
+      "name": "Cloaked",
+      "category": "email alias",
+      "package": "app.android.cloaked",
+      "source": {
+        "type": "play_anonymous"
+      },
+      "versionCode": 0,
+      "versionName": "",
+      "signers": [
+        "581d497a77f997ec3d5f2860f8760fe275c0386033f48c3814408b6b5e3e63c3"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "Play-only email-alias app. It is never re-hosted.",
+      "redistribute": false,
+      "license": "proprietary"
+    },
+    {
+      "id": "app.atak",
+      "name": "ATAK-CIV",
+      "category": "maps",
+      "package": "com.atakmap.app.civ",
+      "source": {
+        "type": "play_anonymous"
+      },
+      "versionCode": 0,
+      "versionName": "",
+      "signers": [
+        "94cf4bac08acfd8a90ddfce88f5772215ae0639833d5dd8bfe3fd6819c8961da"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "READ_MEDIA_AUDIO",
+        "POST_NOTIFICATIONS",
+        "RECORD_AUDIO"
+      ],
+      "privacy_note": "Play-only. It is never re-hosted. Location and the microphone are granted only for this package.",
+      "redistribute": false,
+      "license": "proprietary"
+    },
+    {
+      "id": "app.ice",
+      "name": "Instant Connect Enterprise",
+      "category": "comms",
+      "package": "com.dillonkane.ice.flutter",
+      "source": {
+        "type": "play_anonymous"
+      },
+      "versionCode": 0,
+      "versionName": "",
+      "signers": [
+        "3977fcccf4227ed8388eed87af02ce06e522c90bfbee42de2fe94a7ccce978f1"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "Play-only. It is never re-hosted.",
+      "redistribute": false,
+      "license": "proprietary"
+    },
+    {
+      "id": "app.cx",
+      "name": "CX File Explorer",
+      "category": "files",
+      "package": "com.cxinventor.file.explorer",
+      "source": {
+        "type": "play_anonymous"
+      },
+      "versionCode": 0,
+      "versionName": "",
+      "signers": [
+        "26a41539862a721906efc29d786cfdb3eebed7349d349f97c3871e0e748c906d"
+      ],
+      "default_selected": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "Play-only. It is never re-hosted.",
+      "redistribute": false,
+      "license": "proprietary"
+    },
+    {
+      "id": "app.protonvpn",
+      "name": "Proton VPN",
+      "category": "VPN/DNS",
+      "package": "ch.protonvpn.android",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 605220300,
+      "versionName": "5.22.3.0",
+      "signers": [
+        "950ee2d4d0a43ffba7ee1da9541c4a13defe81eb697ba7d24c17f6f886e32124"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build. A Proton account is optional and is not created by the builder.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.mullvad",
+      "name": "Mullvad VPN",
+      "category": "VPN/DNS",
+      "package": "net.mullvad.mullvadvpn",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 26139000,
+      "versionName": "2026.13",
+      "signers": [
+        "e1b66af1ac4869a33b091f81dcbd577bf8dcfe9125ddde3381bfff91813331ec"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build. Account number stays in the app, not in this log.",
+      "redistribute": true,
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "id": "app.duckduckgo",
+      "name": "DuckDuckGo",
+      "category": "browser",
+      "package": "com.duckduckgo.mobile.android",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 53050000,
+      "versionName": "5.305.0",
+      "signers": [
+        "f0707d021c0bf3e6f8dcc11ba3f5700425d597dca301a31e210556934ebb1b0a"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build of the privacy browser.",
+      "redistribute": true,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "app.simplex",
+      "name": "SimpleX",
+      "category": "messaging",
+      "package": "chat.simplex.app",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 404,
+      "versionName": "7.1.7",
+      "signers": [
+        "aec195dcfd4614bd3a91ec26d1d514c87571c5cc8dcf48083f9283143ca2b9a6"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "CAMERA"
+      ],
+      "privacy_note": "F-Droid build. No phone number is required.",
+      "redistribute": true,
+      "license": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "app.organicmaps",
+      "name": "Organic Maps",
+      "category": "maps",
+      "package": "app.organicmaps",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 26120205,
+      "versionName": "2026.12.02-5-FDroid",
+      "signers": [
+        "e216fc386c327ec88d056026f1dea27be2bc3f9d7ee956e4361c4b64ec459fe9"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build. Maps work offline. Location is granted only if you tick this app.",
+      "redistribute": true,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "app.heliboard",
+      "name": "HeliBoard",
+      "category": "keyboard",
+      "package": "helium314.keyboard",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 4201,
+      "versionName": "4.2",
+      "signers": [
+        "5ec0a5313aa43558ee75b20b58ccd8194cdbf066df94a43ba288d933d60b86ce"
+      ],
+      "default_selected": false,
+      "permissions": [],
+      "privacy_note": "F-Droid build. No network permission is granted here.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.ente",
+      "name": "Ente Auth",
+      "category": "passwords",
+      "package": "io.ente.auth",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 1118,
+      "versionName": "4.4.26",
+      "signers": [
+        "bf5452863281d81bffcdf8550320ca2a300844541bef5c4859b066c2305c6352"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "CAMERA",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build. Camera is only for scanning a setup QR code.",
+      "redistribute": true,
+      "license": "AGPL-3.0-only"
+    },
+    {
+      "id": "app.aegis",
+      "name": "Aegis",
+      "category": "passwords",
+      "package": "com.beemdevelopment.aegis",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 82,
+      "versionName": "3.4.3",
+      "signers": [
+        "09cfde62e2a81c8050d3be4c20e3f8d8ddd01531be1b47cb3b0eec213f641f89"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "CAMERA",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build. Tokens stay on the phone. Camera is only for a QR code.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.keepassdx",
+      "name": "KeePassDX",
+      "category": "passwords",
+      "package": "com.kunzisoft.keepass.libre",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 46001,
+      "versionName": "4.6.0",
+      "signers": [
+        "c810aab7efa4d5ad3fc2941fdf5f99b88a3b73f86219715627edb4dabac541a4"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid libre build. The Play package id is different and is not used.",
+      "redistribute": true,
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "id": "app.netguard",
+      "name": "NetGuard",
+      "category": "VPN/DNS",
+      "package": "eu.faircode.netguard",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 2026080101,
+      "versionName": "2.337",
+      "signers": [
+        "cd775f59ee5aebba18d9f20aa5d69c7b6952958224b7c93f597e174b57b4dd8f"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build. A local firewall, with no account.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.rethink",
+      "name": "RethinkDNS",
+      "category": "VPN/DNS",
+      "package": "com.celzero.bravedns",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 709,
+      "versionName": "v0.5.8",
+      "signers": [
+        "abc6766ba34e027dc7dfa29b1c2b5b1d1dc14f7ba637895a81dfb68e40bc1579"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build. DNS and firewall stay on the device.",
+      "redistribute": true,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "app.obtainium",
+      "name": "Obtainium",
+      "category": "app stores",
+      "package": "dev.imranr.obtainium.fdroid",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 23623,
+      "versionName": "1.7.4",
+      "signers": [
+        "b353601f6a1d5fd6603ae2f50be80cf301367b86b6ab8b1f66243da96cd57362"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid build. It installs other apps, so leave it unticked unless you want that.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.gallery",
+      "name": "Fossify Gallery",
+      "category": "files",
+      "package": "org.fossify.gallery",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 50,
+      "versionName": "1.14.3",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. Gallery. Storage access is limited to photos.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.files",
+      "name": "Fossify File Manager",
+      "category": "files",
+      "package": "org.fossify.filemanager",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 17,
+      "versionName": "1.6.5",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. File manager. It uses the system file picker rather than a Google account.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.messages",
+      "name": "Fossify Messages",
+      "category": "messaging",
+      "package": "org.fossify.messages",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 27,
+      "versionName": "1.10.3",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "READ_CONTACTS",
+        "READ_SMS",
+        "RECEIVE_SMS",
+        "SEND_SMS",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. SMS app. Those permissions are its job and nothing else is granted.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.calendar",
+      "name": "Fossify Calendar",
+      "category": "other",
+      "package": "org.fossify.calendar",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 25,
+      "versionName": "1.12.2",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "READ_CALENDAR",
+        "WRITE_CALENDAR",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. Local calendar.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.contacts",
+      "name": "Fossify Contacts",
+      "category": "other",
+      "package": "org.fossify.contacts",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 13,
+      "versionName": "1.6.0",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "READ_CONTACTS",
+        "WRITE_CONTACTS"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. Local contacts.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.clock",
+      "name": "Fossify Clock",
+      "category": "other",
+      "package": "org.fossify.clock",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 10,
+      "versionName": "1.6.0",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. Clock and alarms.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.phone",
+      "name": "Fossify Phone",
+      "category": "comms",
+      "package": "org.fossify.phone",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 22,
+      "versionName": "1.11.1",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "READ_CONTACTS",
+        "CALL_PHONE",
+        "READ_PHONE_STATE",
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. Phone app. The microphone is only for calls.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.keyboard",
+      "name": "Fossify Keyboard",
+      "category": "keyboard",
+      "package": "org.fossify.keyboard",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 14,
+      "versionName": "1.9.1",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. On-device keyboard. No extra permissions.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.camera",
+      "name": "Fossify Camera",
+      "category": "other",
+      "package": "org.fossify.camera",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 11,
+      "versionName": "1.5.0",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "CAMERA"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. Camera only.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.notes",
+      "name": "Fossify Notes",
+      "category": "other",
+      "package": "org.fossify.notes",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 13,
+      "versionName": "1.7.0",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. Local notes.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "app.fossify.recorder",
+      "name": "Fossify Voice Recorder",
+      "category": "other",
+      "package": "org.fossify.voicerecorder",
+      "source": {
+        "type": "fdroid"
+      },
+      "versionCode": 22,
+      "versionName": "1.7.5",
+      "signers": [
+        "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+      ],
+      "default_selected": false,
+      "permissions": [
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS"
+      ],
+      "privacy_note": "F-Droid Fossify build, signed by the Fossify key. Voice recorder. The microphone is only for recordings.",
+      "redistribute": true,
+      "license": "GPL-3.0-only"
+    }
+  ],
+  "omitted": [
+    {
+      "name": "Proton Mail",
+      "reason": "No F-Droid package, and no published certificate digest could be verified for a GitHub or Play build."
+    },
+    {
+      "name": "Tor Browser",
+      "reason": "org.torproject.torbrowser is not in the F-Droid index, so there is no verified signer to pin."
+    },
+    {
+      "name": "Mullvad Browser",
+      "reason": "No official Android package with a verified signer. Mullvad VPN is listed instead."
+    },
+    {
+      "name": "Molly",
+      "reason": "No Molly package was in the F-Droid index, so its signer was not verified."
+    },
+    {
+      "name": "FUTO Keyboard",
+      "reason": "Not in the F-Droid index, and no certificate digest was verified. HeliBoard is listed instead."
+    }
+  ]
+}
