@@ -1,0 +1,54 @@
+name: Refresh catalog
+
+on:
+  schedule:
+    # 06:17 UTC every day. GitHub may delay this on the free tier.
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "catalog/**"
+      - ".github/workflows/refresh-catalog.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install openssl
+        run: sudo apt-get update && sudo apt-get install -y openssl
+      - name: Refresh versions and OTA
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/refresh_catalog.py
+      - name: Mirror open-source APKs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/mirror_apks.py
+      - name: Validate catalog
+        run: python tools/validate_catalog.py
+      - name: Sign manifest
+        env:
+          CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
+        run: python tools/sign_manifest.py
+      - name: Commit catalog updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/apps.json catalog/devices.json manifest.json manifest.json.sig keys/catalog-ed25519.pub
+          if git diff --cached --quiet; then
+            echo "No catalog changes to commit."
+          else
+            if [ ! -s .refresh-summary ]; then
+              printf 'Refresh catalog\n\n- Re-signed manifest.json\n' > .refresh-summary
+            fi
+            git commit -F .refresh-summary
+            git push
+          fi

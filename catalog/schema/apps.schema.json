@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/itsjw3/phone-builder/catalog/schema/apps.schema.json",
+  "title": "Pixel Builder app catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["apps"],
+  "properties": {
+    "apps": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/app" }
+    },
+    "omitted": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "reason"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "reason": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "app": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "name", "category", "package", "source", "versionCode", "versionName",
+        "signers", "default_selected", "permissions", "privacy_note", "redistribute", "license"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^app\\.[a-z0-9.]+$" },
+        "name": { "type": "string", "minLength": 1 },
+        "category": {
+          "enum": [
+            "browser", "messaging", "passwords", "VPN/DNS", "keyboard", "app stores",
+            "files", "email alias", "maps", "comms", "other"
+          ]
+        },
+        "package": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z][A-Za-z0-9_]*)+$" },
+        "source": { "$ref": "#/$defs/source" },
+        "versionCode": { "type": "integer", "minimum": 0 },
+        "versionName": { "type": "string" },
+        "signers": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/sha256" }
+        },
+        "default_selected": { "type": "boolean" },
+        "permissions": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[A-Z0-9_]+$" }
+        },
+        "privacy_note": { "type": "string", "minLength": 1 },
+        "redistribute": { "type": "boolean" },
+        "license": { "type": "string", "minLength": 1 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["fdroid", "github_release", "vendor_url", "play_anonymous"] },
+        "repo": { "type": "string", "pattern": "^[^/]+/[^/]+$" },
+        "asset": { "type": "string", "minLength": 1 },
+        "releaseName": { "type": "string" },
+        "tag": { "type": "string" },
+        "kind": { "enum": ["signal"] },
+        "url": { "type": "string", "pattern": "^https://" },
+        "fileSha256": { "$ref": "#/$defs/sha256" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "github_release" } } },
+          "then": { "required": ["repo", "asset"] }
+        },
+        {
+          "if": { "properties": { "type": { "const": "vendor_url" } } },
+          "then": { "required": ["url"] }
+        },
+        {
+          "if": { "properties": { "type": { "const": "play_anonymous" } } },
+          "then": { "properties": { "repo": false, "url": false } }
+        }
+      ]
+    }
+  }
+}

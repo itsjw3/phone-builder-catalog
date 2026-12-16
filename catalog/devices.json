@@ -1,0 +1,61 @@
+{
+  "devices": [
+    {
+      "id": "blazer",
+      "codename": "blazer",
+      "name": "Pixel 10 Pro",
+      "manufacturer": "Google",
+      "family": "pixel",
+      "androidVersion": "17.0.0",
+      "ota": {
+        "buildId": "CP4A.261205.008.B3",
+        "url": "https://dl.google.com/dl/android/aosp/blazer-ota-cp4a.261205.008.b3-99488421.zip",
+        "sha256": "99488421f4be9c6d423752b57dcbe3c5397f17dea58924464dd08e0ee2c1a206",
+        "pageUrl": "https://developers.google.com/android/ota",
+        "date": "Dec 2026"
+      },
+      "settings": {
+        "androidRelease": "17",
+        "abi": "arm64-v8a",
+        "density": 480,
+        "screen": {
+          "width": 1280,
+          "height": 2856
+        },
+        "motionSensors": "on",
+        "packageAction": "disable"
+      }
+    }
+  ],
+  "families": [
+    {
+      "id": "pixel",
+      "settings": [
+        "androidRelease",
+        "abi",
+        "density",
+        "screen",
+        "motionSensors",
+        "packageAction"
+      ],
+      "note": "Another Pixel is a new device object with the same fields as blazer, including ota.buildId, ota.url, ota.sha256, and androidVersion."
+    },
+    {
+      "id": "samsung",
+      "models": [
+        "Galaxy S25",
+        "Galaxy Z Fold 8"
+      ],
+      "settings": [
+        "androidRelease",
+        "abi",
+        "density",
+        "screen",
+        "motionSensors",
+        "packageAction",
+        "knox"
+      ],
+      "note": "Same OTA fields as a Pixel. knox is the settings difference. No image is pinned until an official URL and sha256 are verified."
+    }
+  ]
+}

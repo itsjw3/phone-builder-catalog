@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/itsjw3/phone-builder/catalog/schema/devices.schema.json",
+  "title": "Pixel Builder device catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["devices"],
+  "properties": {
+    "devices": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/device" }
+    },
+    "families": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "note"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "models": { "type": "array", "items": { "type": "string" } },
+          "settings": { "type": "array", "items": { "type": "string" } },
+          "note": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "device": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "codename", "name", "manufacturer", "family", "androidVersion", "ota", "settings"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "codename": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "manufacturer": { "type": "string", "minLength": 1 },
+        "family": { "enum": ["pixel", "samsung"] },
+        "androidVersion": { "type": "string", "minLength": 1 },
+        "ota": { "$ref": "#/$defs/ota" },
+        "settings": { "type": "object" }
+      }
+    },
+    "ota": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["buildId", "url", "sha256", "pageUrl"],
+      "properties": {
+        "buildId": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https://dl\\.google\\.com/" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "pageUrl": { "type": "string", "pattern": "^https://" },
+        "date": { "type": "string" }
+      }
+    }
+  }
+}
