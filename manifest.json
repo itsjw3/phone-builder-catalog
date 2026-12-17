@@ -33,10 +33,10 @@
         "type": "vendor_url",
         "kind": "signal",
         "url": "https://updates.signal.org/android/latest.json",
-        "fileSha256": "6aba97e2bb592acc281024d48511c96dae66f528461181fe164999e3c0ae2c78"
+        "fileSha256": "2a5d2bc8941fbb55cdaad9b38bb84fd6c6c86de1941c1ebf0f0ad6769d67117b"
       },
-      "versionCode": 179102,
-      "versionName": "8.38.5",
+      "versionCode": 179701,
+      "versionName": "8.39.5",
       "signers": [
         "29f34e5f27f211b424bc5bf9d67162c0eafba2da35af35c16416fc446276ba26"
       ],
@@ -307,8 +307,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 53050000,
-      "versionName": "5.305.0",
+      "versionCode": 53060000,
+      "versionName": "5.306.0",
       "signers": [
         "f0707d021c0bf3e6f8dcc11ba3f5700425d597dca301a31e210556934ebb1b0a"
       ],
@@ -328,8 +328,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 404,
-      "versionName": "7.1.7",
+      "versionCode": 406,
+      "versionName": "7.1.8",
       "signers": [
         "aec195dcfd4614bd3a91ec26d1d514c87571c5cc8dcf48083f9283143ca2b9a6"
       ],
@@ -436,8 +436,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 46001,
-      "versionName": "4.6.0",
+      "versionCode": 46100,
+      "versionName": "4.6.1",
       "signers": [
         "c810aab7efa4d5ad3fc2941fdf5f99b88a3b73f86219715627edb4dabac541a4"
       ],
