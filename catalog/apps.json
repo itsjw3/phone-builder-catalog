@@ -265,8 +265,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 605220300,
-      "versionName": "5.22.3.0",
+      "versionCode": 605223800,
+      "versionName": "5.22.38.0",
       "signers": [
         "950ee2d4d0a43ffba7ee1da9541c4a13defe81eb697ba7d24c17f6f886e32124"
       ],
@@ -286,8 +286,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 26139000,
-      "versionName": "2026.13",
+      "versionCode": 26149000,
+      "versionName": "2026.14",
       "signers": [
         "e1b66af1ac4869a33b091f81dcbd577bf8dcfe9125ddde3381bfff91813331ec"
       ],
@@ -328,8 +328,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 406,
-      "versionName": "7.1.8",
+      "versionCode": 408,
+      "versionName": "7.1.9",
       "signers": [
         "aec195dcfd4614bd3a91ec26d1d514c87571c5cc8dcf48083f9283143ca2b9a6"
       ],
@@ -436,8 +436,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 46100,
-      "versionName": "4.6.1",
+      "versionCode": 46200,
+      "versionName": "4.6.2",
       "signers": [
         "c810aab7efa4d5ad3fc2941fdf5f99b88a3b73f86219715627edb4dabac541a4"
       ],
