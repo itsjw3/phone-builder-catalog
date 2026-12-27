@@ -328,8 +328,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 408,
-      "versionName": "7.1.9",
+      "versionCode": 410,
+      "versionName": "7.1.10",
       "signers": [
         "aec195dcfd4614bd3a91ec26d1d514c87571c5cc8dcf48083f9283143ca2b9a6"
       ],
@@ -350,8 +350,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 26120205,
-      "versionName": "2026.12.02-5-FDroid",
+      "versionCode": 26122301,
+      "versionName": "2026.12.23-1-FDroid",
       "signers": [
         "e216fc386c327ec88d056026f1dea27be2bc3f9d7ee956e4361c4b64ec459fe9"
       ],
@@ -392,8 +392,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 1118,
-      "versionName": "4.4.26",
+      "versionCode": 1158,
+      "versionName": "4.4.27",
       "signers": [
         "bf5452863281d81bffcdf8550320ca2a300844541bef5c4859b066c2305c6352"
       ],
