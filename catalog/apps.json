@@ -436,8 +436,8 @@
       "source": {
         "type": "fdroid"
       },
-      "versionCode": 46200,
-      "versionName": "4.6.2",
+      "versionCode": 46300,
+      "versionName": "4.6.3",
       "signers": [
         "c810aab7efa4d5ad3fc2941fdf5f99b88a3b73f86219715627edb4dabac541a4"
       ],
